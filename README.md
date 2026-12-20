@@ -1,4 +1,6 @@
-**# Sistema de Gestión de Tareas - VERSION PRINCIPAL**
+
+**# Sistema de Gestión de Tareas
+
 
 
 
